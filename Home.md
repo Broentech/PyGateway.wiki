@@ -12,4 +12,4 @@ It consist of three threads:
 3. Third Thread read the stored json files and try to send it over the https.
 It also include the token fetching functions and the Logger function.
 
-Plase Read README file for detailed instructions (It also include a Q/A section)!
+Please Read README file for detailed instructions (It also include a Q/A section)!
